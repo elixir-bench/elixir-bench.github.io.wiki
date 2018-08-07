@@ -42,10 +42,14 @@ published on Hex.
 
 The project consists of several components:
 
-* [the API server](https://github.com/elixir-bench-api) - powers everything and is responsible for scheduling execution of benchmarks. The server provides a public GraphQL API for exploring the results of the benchmarks and a private JSON API for communication with the runner server.
-* [the runner server](https://github.com/elixir-bench-runner) - runs on separate infrastructure and is responsible for consistent execution of benchmarks jobs.
-* [the runner container](https://github.com/elixir-bench-runner-container) - scripts to build docker container which fetches project source and executes benchmarks.
-* [the front-end](https://github.com/elixir-bench-web) - is a website that leverages the GraphQL API and facilitates exploration of the results
+* [the API server](https://github.com/elixir-bench/elixir-bench-api) - powers everything and is responsible for scheduling execution of benchmarks. The server provides a public GraphQL API for exploring the results of the benchmarks and a private JSON API for communication with the runner server.
+* [the runner server](https://github.com/elixir-bench/elixir-bench-runner) - runs on separate infrastructure and is responsible for consistent execution of benchmarks jobs.
+* [the runner container](https://github.com/elixir-bench/elixir-bench-runner-container) - scripts to build docker container which fetches project source and executes benchmarks.
+* [the front-end](https://github.com/elixir-bench/elixir-bench-web) - is a website that leverages the GraphQL API and facilitates exploration of the results
+
+## Join us!
+
+Questions, discussions and announcements are made in the [#elixir-lang]() group on Slack! You can join us at the [#elixir-bench]() channel
 
 ## Future development
 
@@ -56,5 +60,4 @@ We aim to deliver soon new features to the Benchmark lovers:
 - Track job status pending/running/finished/failed
 - Save/Download docker-compose file from job
 - Be able to search repository
-- Detect performance regressions
-- Integrate with Github Pull Request Checks and a lot more!
+- Detect and notify performance regressions and a lot more!
