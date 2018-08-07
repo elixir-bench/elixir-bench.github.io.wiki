@@ -77,7 +77,7 @@ deps:
 
 ## Benchmark Samples
 
-Here are some projects that you can grab inspired to learn and setup your
+Here are some projects that you can get inspired to learn and setup your
 benchmarks!
 
 - [Ecto](https://github.com/elixir-ecto/ecto)
