@@ -19,7 +19,7 @@ To start using ElixirBench, make sure you have:
 ## How to get started
 
 1. Go to your project `settings > webhooks`.
-1. Add a webhook pointing to `https://elixir-bench.gigalixirapp.com/hooks/handle` and listening
+1. Add a webhook pointing to `https://api.elixirbench.org/hooks/handle` and listening
 to `push` and `pull-request` events.
 1. Make sure the webhook successfuly responded to the `ping event`. :heavy_check_mark: 
 1. Add a `bench/config.yml` file to your repository to tell ElixirBench what to
